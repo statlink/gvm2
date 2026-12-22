@@ -13,6 +13,8 @@ Description: Random values generation from, and density of, the generalized von
 License: GPL (>= 2)
 Encoding: UTF-8
 NeedsCompilation: yes
-Packaged: 2026-12-20 18:17:55 UTC; root
 Author: Michail Tsagris [aut, cre] and Wolf-Dieter Richter [aut, cph]
 Maintainer: Michail Tsagris <mtsagris@uoc.gr>
+Depends: R (>= 4.0)
+Imports: stats
+Suggests: Directional
