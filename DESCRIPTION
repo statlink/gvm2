@@ -13,7 +13,7 @@ Description: Random values generation from, and density of, the generalized von
 License: GPL (>= 2)
 Encoding: UTF-8
 NeedsCompilation: yes
-Author: Michail Tsagris [aut, cre] and Wolf-Dieter Richter [aut, cph]
+Author: Michail Tsagris [aut, cre], Wolf-Dieter Richter [aut, cph]
 Maintainer: Michail Tsagris <mtsagris@uoc.gr>
 Depends: R (>= 4.0)
 Imports: stats
