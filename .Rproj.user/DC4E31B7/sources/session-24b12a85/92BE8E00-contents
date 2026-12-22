@@ -1,0 +1,18 @@
+Package: gvm2
+Type: Package
+Title: Simulation from the Generalized von Mises Distribution of Order Two
+Version: 1.0
+Date: 2026-12-22
+Authors@R: c(person("Michail", "Tsagris", email = "mtsagris@uoc.gr", role = c("aut", "cre")),
+person("Wolf-Dieter", "Richter", email = "wolf-dieter.richter@uni-rostock.de", role = c("aut", "cph") ) )
+Description: Random values generation from, and density of, the generalized von
+    Mises distribution of order two on the circle. The random values are
+    generated with the exact acceptance-rejection algorithm that uses a
+    piecewise linear envelope built from the local extrema and the inflexion
+    points of the density. References: Dietrich and Richter (2017) <doi:10.1007/s13571-016-0118-6> and Richter (2017) <doi:0.23919/ICIF.2017.8009683>.
+License: GPL (>= 2)
+Encoding: UTF-8
+NeedsCompilation: yes
+Packaged: 2026-12-20 18:17:55 UTC; root
+Author: Michail Tsagris [aut, cre] and Wolf-Dieter Richter [aut, cph]
+Maintainer: Michail Tsagris <mtsagris@uoc.gr>

@@ -1,0 +1,3 @@
+useDynLib(gvm2, .registration = TRUE, .fixes = "F_")
+importFrom(stats, runif)
+export(rgvm2, dgvm2)
